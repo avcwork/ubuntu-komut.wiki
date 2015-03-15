@@ -9,7 +9,9 @@ deb http://ppa.launchpad.net/ubuntu-clamav/ppa/ubuntu hardy main
 
 ### Veritabanına eklenecek kelimeler
 sudo apt-key adv --recv-keys --keyserver keyserver.ubuntu.com 0xf80220d0e695a455e651ac4d8ab767895adc2037 
+
 sudo apt-get update
+
 sudo apt-get upgrade
 
 ### Güncel Veritabanı kontrolü
