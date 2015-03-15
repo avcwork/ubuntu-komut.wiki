@@ -1,5 +1,3 @@
-#Linux | ClamAV Zararlı Kod (Virus) Tarayıcı Terminal Ekranı Kullanım Kodları
-
 ### ClamAV Kurulumu
 sudo apt-get install clamav
 
